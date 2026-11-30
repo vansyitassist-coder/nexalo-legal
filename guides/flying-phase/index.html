@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-46E3GTQ8JZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-46E3GTQ8JZ');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Flying Phase in Nine Men's Morris, Explained | Nexalo Guides</title>
+  <meta name="description" content="Down to three pieces in Nine Men's Morris? Your pieces can fly to any empty point. How the flying phase works, why it exists, and how both sides should play it." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://nexalo.online/guides/flying-phase/" />
+  <link rel="icon" type="image/svg+xml" href="/assets/nexalo-symbol.svg" />
+
+  <meta property="og:title" content="The Flying Phase in Nine Men's Morris, Explained" />
+  <meta property="og:description" content="How the flying phase works, why it exists, and how both sides should play it." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://nexalo.online/guides/flying-phase/" />
+  <meta property="og:image" content="https://nexalo.online/assets/screenshot-match.png" />
+  <meta property="og:site_name" content="Nexalo" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Flying Phase in Nine Men's Morris, Explained" />
+  <meta name="twitter:description" content="How the flying phase works, why it exists, and how both sides should play it." />
+  <meta name="twitter:image" content="https://nexalo.online/assets/screenshot-match.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "The Flying Phase in Nine Men's Morris, Explained",
+    "description": "Down to three pieces in Nine Men's Morris? Your pieces can fly to any empty point. How the flying phase works, why it exists, and how both sides should play it.",
+    "image": "https://nexalo.online/assets/screenshot-match.png",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "author": { "@type": "Organization", "name": "Nexalo", "url": "https://nexalo.online/" },
+    "publisher": { "@type": "Organization", "name": "Nexalo", "url": "https://nexalo.online/" },
+    "mainEntityOfPage": "https://nexalo.online/guides/flying-phase/"
+  }
+  </script>
+
+  <style>
+    :root {
+      --nx-bg-primary: #090d16;
+      --nx-bg-secondary: #0f1625;
+      --nx-bg-elevated: #141e31;
+      --nx-surface-card: #121b2d;
+      --nx-surface-stroke: #24314f;
+      --nx-text-primary: #f8fafc;
+      --nx-text-secondary: #cbd5e1;
+      --nx-text-muted: #94a3b8;
+      --nx-gold-300: #f1c768;
+      --nx-gold-400: #e5b84b;
+      --nx-gold-500: #cf9c2f;
+      --nx-gold-600: #a97719;
+      --nx-accent-300: #5eead4;
+      --nx-accent-400: #2dd4bf;
+      --nx-accent-500: #14b8a6;
+      --nx-radius-md: 16px;
+      --nx-radius-lg: 22px;
+      --nx-shadow-soft: 0 12px 36px rgba(3, 8, 20, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--nx-bg-primary);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(229, 184, 75, 0.12), transparent 38%),
+        radial-gradient(circle at 85% 18%, rgba(45, 212, 191, 0.1), transparent 36%);
+      color: var(--nx-text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Plus Jakarta Sans", Inter, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--nx-gold-300);
+      text-decoration: none;
+      transition: color 0.18s ease;
+    }
+
+    a:hover {
+      color: var(--nx-accent-300);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Navigation */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(9, 13, 22, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(36, 49, 79, 0.75);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      height: 44px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.94rem;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      color: var(--nx-text-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--nx-gold-300);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 72px 0 64px;
+      border-bottom: 1px solid rgba(36, 49, 79, 0.55);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(229, 184, 75, 0.12);
+      border: 1px solid rgba(229, 184, 75, 0.38);
+      color: var(--nx-gold-300);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(2.15rem, 4.2vw, 3.35rem);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+      color: var(--nx-text-primary);
+    }
+
+    h1 span.highlight {
+      background: linear-gradient(135deg, var(--nx-gold-300) 0%, var(--nx-gold-500) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-lead {
+      font-size: 1.12rem;
+      color: var(--nx-text-secondary);
+      margin-bottom: 30px;
+      max-width: 600px;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 24px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--nx-gold-300) 0%, var(--nx-gold-500) 100%);
+      color: #0b0f17;
+      font-weight: 800;
+      font-size: 0.98rem;
+      box-shadow: 0 8px 24px rgba(207, 156, 47, 0.25);
+    }
+
+    .btn-primary:hover {
+      color: #090d16;
+      filter: brightness(1.06);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 22px;
+      border-radius: 14px;
+      background: var(--nx-bg-elevated);
+      border: 1px solid var(--nx-surface-stroke);
+      color: var(--nx-text-primary);
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--nx-gold-400);
+      color: var(--nx-gold-300);
+    }
+
+    .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.88rem;
+      color: var(--nx-text-muted);
+    }
+
+    .meta-tags span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Tactical 24-Point Board Diagram Card */
+    .board-showcase-card {
+      background: linear-gradient(180deg, rgba(20, 30, 49, 0.9) 0%, rgba(15, 22, 37, 0.95) 100%);
+      border: 1px solid var(--nx-surface-stroke);
+      border-radius: var(--nx-radius-lg);
+      padding: 28px;
+      box-shadow: var(--nx-shadow-soft);
+      text-align: center;
+    }
+
+    .board-svg {
+      width: 100%;
+      max-width: 310px;
+      height: auto;
+      margin: 0 auto 16px;
+      display: block;
+    }
+
+    .board-caption {
+      font-size: 0.88rem;
+      color: var(--nx-text-muted);
+    }
+
+    /* Section Styling */
+    section.section-block {
+      padding: 68px 0;
+      border-bottom: 1px solid rgba(36, 49, 79, 0.5);
+    }
+
+    .section-header {
+      max-width: 720px;
+      margin-bottom: 40px;
+    }
+
+    .section-eyebrow {
+      color: var(--nx-accent-400);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--nx-text-primary);
+    }
+
+    .section-subtitle {
+      color: var(--nx-text-secondary);
+      font-size: 1.02rem;
+    }
+
+    /* Feature Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .feature-card {
+      background: var(--nx-surface-card);
+      border: 1px solid var(--nx-surface-stroke);
+      border-radius: var(--nx-radius-md);
+      padding: 24px;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(229, 184, 75, 0.55);
+    }
+
+    .feature-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(45, 212, 191, 0.12);
+      color: var(--nx-accent-300);
+      margin-bottom: 14px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--nx-text-primary);
+    }
+
+    .feature-card p {
+      font-size: 0.94rem;
+      color: var(--nx-text-secondary);
+    }
+
+    /* Rules Mechanics 3-Step */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .rule-box {
+      background: linear-gradient(180deg, rgba(18, 27, 45, 0.95) 0%, rgba(12, 18, 31, 0.95) 100%);
+      border: 1px solid var(--nx-surface-stroke);
+      border-radius: var(--nx-radius-md);
+      padding: 26px;
+    }
+
+    .rule-step {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(229, 184, 75, 0.16);
+      border: 1px solid rgba(229, 184, 75, 0.45);
+      color: var(--nx-gold-300);
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .rule-box h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .rule-box p {
+      color: var(--nx-text-secondary);
+      font-size: 0.94rem;
+    }
+
+    /* Screenshots Gallery */
+    .screenshots-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+      align-items: start;
+    }
+
+    .screenshot-card {
+      background: var(--nx-surface-card);
+      border: 1px solid var(--nx-surface-stroke);
+      border-radius: var(--nx-radius-lg);
+      overflow: hidden;
+      box-shadow: var(--nx-shadow-soft);
+    }
+
+    .screenshot-frame {
+      background: #070a12;
+      padding: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-bottom: 1px solid var(--nx-surface-stroke);
+    }
+
+    .screenshot-frame img {
+      max-height: 520px;
+      width: auto;
+      max-width: 100%;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .screenshot-info {
+      padding: 20px 24px;
+    }
+
+    .screenshot-info h3 {
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+      color: var(--nx-text-primary);
+    }
+
+    .screenshot-info p {
+      font-size: 0.92rem;
+      color: var(--nx-text-secondary);
+    }
+
+    /* Footer */
+    footer.site-footer {
+      padding: 52px 0 44px;
+      background: #070a11;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(36, 49, 79, 0.55);
+    }
+
+    .footer-brand p {
+      color: var(--nx-text-muted);
+      font-size: 0.92rem;
+      margin-top: 12px;
+      max-width: 380px;
+    }
+
+    .footer-col h3 {
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--nx-text-primary);
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.86rem;
+      color: var(--nx-text-muted);
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        gap: 14px;
+        font-size: 0.86rem;
+      }
+    }
+  </style>
+  <style>
+    .article-wrap { max-width: 780px; margin: 0 auto; }
+    .article-meta { color: var(--nx-text-muted); font-size: 0.9rem; margin-bottom: 26px; }
+    .article-body p { color: var(--nx-text-secondary); margin-bottom: 16px; font-size: 1.03rem; }
+    .article-body h2 { margin: 38px 0 12px; font-size: 1.55rem; }
+    .article-body h3 { margin: 26px 0 8px; font-size: 1.2rem; color: var(--nx-text-primary); }
+    .article-body ul, .article-body ol { margin: 0 0 16px 22px; color: var(--nx-text-secondary); }
+    .article-body li { margin-bottom: 8px; }
+    .article-body strong { color: var(--nx-text-primary); }
+    .keep-learning { margin-top: 48px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand-link" aria-label="Nexalo Home">
+        <img src="/assets/nexalo-logo.svg" alt="Nexalo Logo" class="brand-logo" width="190" height="50" />
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/">Nexalo Home</a>
+        <a href="/games/tactical-mill/">Tactical Mill</a>
+        <a href="/guides/">Guides</a>
+        <a href="/privacy">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-block">
+      <div class="container">
+        <div class="article-wrap">
+          <div class="section-eyebrow">Guide — Endgame</div>
+          <h1>The Flying Phase in Nine Men's Morris, Explained</h1>
+          <p class="article-meta">From the Tactical Mill team • Updated November 30, 2026 • <a href="/guides/">All guides</a></p>
+
+          <div class="article-body">
+            <p>Every Nine Men's Morris game that runs long enough reaches the same turning point: one player drops to <strong>three pieces</strong>, and the movement rules suddenly change for them. This is the <strong>flying phase</strong> (sometimes called "hopping") — the most misunderstood part of the game, and the reason a "lost" position is often nothing of the kind. New to the game? Learn the basics in our <a href="/guides/nine-mens-morris-rules/">complete rules guide</a> first.</p>
+
+            <h2>What the flying phase is</h2>
+            <p>The rule is one sentence: <strong>a player with exactly three pieces may move any of their pieces to any empty point on the board</strong> — not just to an adjacent point along a line.</p>
+            <p>Everything else stays the same. You still move one piece per turn, forming a mill still captures an opponent piece, and pieces inside mills are still protected. The player with more pieces keeps moving normally; only the three-piece player flies. The phase lasts until the game ends — if the flying player drops to two pieces, they have lost, because two pieces can never form a mill.</p>
+
+            <h2>Why the rule exists</h2>
+            <p>Without flying, a player reduced to three sliding pieces is almost always slowly strangled: fewer pieces means fewer moves, fewer moves means no mills, and the endgame becomes a long, hopeless shuffle. Flying flips the script. Three pieces that can land <em>anywhere</em> threaten a mill on the whole board at once, which keeps the weaker side dangerous and the endgame tense. It is one of the oldest comeback mechanics in board games — and it works.</p>
+
+            <h2>Why three flying pieces are so dangerous</h2>
+            <p>With pieces spread across the board, the flying player can usually arrange two of them on one line and hop the third onto the completing point — forming a mill and capturing, sometimes turn after turn. A few things make this hard to stop:</p>
+            <ul>
+              <li><strong>Range:</strong> adjacency no longer limits them, so "blocking" a line's third point only helps if you occupy it — and there are up to 20 lines to watch (16 on the classic board).</li>
+              <li><strong>Protection:</strong> after forming a mill, the pieces inside it cannot be captured while the owner has any piece outside a mill — the flying player's mill often survives to be reopened.</li>
+              <li><strong>Tempo:</strong> every capture brings the stronger side closer to three pieces too — and then <em>both</em> sides fly, and the game becomes a pure shootout.</li>
+            </ul>
+
+            <h2>Playing as the flying side</h2>
+            <ul>
+              <li><strong>Spread out.</strong> Keep your three pieces far apart, on different squares, so that one hop can complete several different lines. Clustered flying pieces waste their range.</li>
+              <li><strong>Think one capture ahead.</strong> After you form a mill and capture, your opponent moves — will your mill survive? Prefer mill lines whose points your opponent cannot easily occupy or dismantle.</li>
+              <li><strong>Chase the equaliser.</strong> Your real goal is not to survive; it is to drag your opponent down to three pieces as well, or to two. Play for captures, not for safety.</li>
+              <li><strong>Mind the draw rules.</strong> If you cannot force progress, repetition and no-capture limits will end the game as a draw — sometimes the correct result to play for when a win is gone.</li>
+            </ul>
+
+            <h2>Playing against the flying side</h2>
+            <ul>
+              <li><strong>The battle is won at four.</strong> The best counter to flying is preventing a comfortable entry into it: when your opponent is at four pieces, strip their mobility and take pieces that sit on strong lines, so their three survivors land scattered and harmless.</li>
+              <li><strong>Keep forming mills.</strong> You can only capture by forming mills of your own, so keep your capture engines (open-and-close mills) running instead of passively chasing their pieces — you cannot block a piece that can land anywhere.</li>
+              <li><strong>Occupy their completing points.</strong> When their two pieces sit on a line, sitting on the third point is the one true block. Prioritise lines they can complete <em>this</em> turn.</li>
+              <li><strong>Do not get drawn down carelessly.</strong> Every trade that costs you a piece without costing them one brings the double-flying shootout closer. If you are ahead, make them spend moves; time favours the side with more mills already built.</li>
+            </ul>
+
+            <h2>Flying in Tactical Mill</h2>
+            <p><a href="/games/tactical-mill/">Tactical Mill</a> keeps the standard flying rule and sharpens it: the board's four diagonal corridors add extra lines, so a flying piece threatens even more of the board, and corner points become prime landing spots. Draws are settled by automatic threefold-repetition and no-capture move-count rules, so a flying player cannot stall forever — sooner or later, someone has to make progress. If you want to feel how dangerous three pieces can be, the offline AI's higher levels are unforgiving flying-phase teachers.</p>
+
+            <p>Master the flying phase and you will stop resigning "lost" games — and start winning some of them. For the skills that get you to the endgame in good shape, read our <a href="/guides/beginner-strategy/">5 opening principles</a>.</p>
+          </div>
+
+          <div class="keep-learning">
+            <div class="features-grid">
+              <article class="feature-card">
+                <span class="feature-tag">Rules — Start Here</span>
+                <h3>Nine Men's Morris Rules: The Complete Guide</h3>
+                <p>Board, phases, mills and captures — the full rules.</p>
+                <p style="margin-top: 14px;"><a href="/guides/nine-mens-morris-rules/"><strong>Read next →</strong></a></p>
+              </article>
+              <article class="feature-card">
+                <span class="feature-tag">Strategy</span>
+                <h3>Beginner Strategy: 5 Opening Principles</h3>
+                <p>The points that matter, double threats, and when to block.</p>
+                <p style="margin-top: 14px;"><a href="/guides/beginner-strategy/"><strong>Read next →</strong></a></p>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="/assets/nexalo-logo.svg" alt="Nexalo Logo" class="brand-logo" width="168" height="44" />
+          <p>
+            Nexalo builds games and software under one account — Nexalo Play for games, Nexalo Soft for business tools.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Products</h3>
+          <ul>
+            <li><a href="/games/tactical-mill/">Tactical Mill — Cờ hàng 24</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/">Nexalo Home</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal &amp; Support</h3>
+          <ul>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/account-deletion">Account &amp; Data Deletion</a></li>
+            <li><a href="mailto:support@nexalo.online">support@nexalo.online</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Nexalo (NexaloOnline). All rights reserved.</span>
+        <span>
+          <a href="/privacy">Privacy Policy</a> &nbsp;|&nbsp;
+          <a href="/account-deletion">Delete Account</a> &nbsp;|&nbsp;
+          <a href="mailto:support@nexalo.online">support@nexalo.online</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
