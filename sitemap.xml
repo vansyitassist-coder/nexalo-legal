@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nexalo.online/</loc>
     <lastmod>2026-12-27</lastmod>
@@ -32,25 +32,37 @@
   </url>
   <url>
     <loc>https://nexalo.online/guides/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexalo.online/guides/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexalo.online/vi/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexalo.online/guides/"/>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nexalo.online/guides/nine-mens-morris-rules/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexalo.online/guides/nine-mens-morris-rules/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexalo.online/vi/guides/cach-choi-co-hang-24/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexalo.online/guides/nine-mens-morris-rules/"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nexalo.online/guides/beginner-strategy/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexalo.online/guides/beginner-strategy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexalo.online/vi/guides/chien-thuat-co-hang-24-cho-nguoi-moi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexalo.online/guides/beginner-strategy/"/>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nexalo.online/guides/flying-phase/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexalo.online/guides/flying-phase/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexalo.online/vi/guides/giai-doan-bay-co-hang-24/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexalo.online/guides/flying-phase/"/>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -68,8 +80,56 @@
   </url>
   <url>
     <loc>https://nexalo.online/guides/how-to-win-nine-mens-morris/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexalo.online/guides/how-to-win-nine-mens-morris/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexalo.online/vi/guides/cach-thang-co-hang-24/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexalo.online/guides/how-to-win-nine-mens-morris/"/>
     <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://nexalo.online/vi/guides/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexalo.online/guides/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexalo.online/vi/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexalo.online/guides/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nexalo.online/vi/guides/cach-choi-co-hang-24/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexalo.online/guides/nine-mens-morris-rules/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexalo.online/vi/guides/cach-choi-co-hang-24/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexalo.online/guides/nine-mens-morris-rules/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nexalo.online/vi/guides/chien-thuat-co-hang-24-cho-nguoi-moi/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexalo.online/guides/beginner-strategy/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexalo.online/vi/guides/chien-thuat-co-hang-24-cho-nguoi-moi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexalo.online/guides/beginner-strategy/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://nexalo.online/vi/guides/giai-doan-bay-co-hang-24/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexalo.online/guides/flying-phase/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexalo.online/vi/guides/giai-doan-bay-co-hang-24/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexalo.online/guides/flying-phase/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://nexalo.online/vi/guides/cach-thang-co-hang-24/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexalo.online/guides/how-to-win-nine-mens-morris/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nexalo.online/vi/guides/cach-thang-co-hang-24/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexalo.online/guides/how-to-win-nine-mens-morris/"/>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 </urlset>
